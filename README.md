@@ -1,4 +1,4 @@
-# desafio-brute-force-medusa
+# desafio-brute-force-medusa keylogger e ransoware
 # Simulando um Ataque de Brute Force com Medusa e Kali Linux
 
 Projeto prático desenvolvido para demonstrar a execução controlada de um ataque de força bruta contra um serviço SSH vulnerável em ambiente de laboratório isolado, seguido de medidas de mitigação.
